@@ -4,7 +4,37 @@
 
 <summary>
 
-## Local Login API (아직 미구현)
+## Local SignUp API
+
+</summary>
+
+<details markdown="1">
+
+### POST `http://3.34.77.7/api/signup`
+
+### Request
+- id, password body에 담아서 요청
+```
+{
+    "id": "mocha",
+    "password": "mochapassword"
+}
+```
+    
+### Response
+- 정상 응답 
+   - 상태 코드 : 201 (Created)
+   - 회원가입 성공!
+- 에러 응답
+  - 상태 코드 : 409 (Conflict))
+  - ID가 중복 될 때
+</details>
+
+#
+
+<summary>
+
+## Local Login API
 
 </summary>
 
