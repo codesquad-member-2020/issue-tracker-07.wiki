@@ -1,5 +1,213 @@
 ## Base URL : http://3.34.77.7
 
-### Github OAuth Login 
-     - GET http://3.34.77.7/api/login/github
-     - App Scheme : io.issuetracker.app://auth?token={Jwt Token}
+#
+
+<summary>
+
+## Local Login API (아직 미구현)
+
+</summary>
+
+<details markdown="1">
+
+### POST `http://3.34.77.7/api/login`
+
+### Request
+- id, password body에 담아서 요청
+```
+{
+    "id": "mocha",
+    "password": "mochapassword"
+}
+```
+    
+### Response
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+   - 로그인 성공!
+- 에러 응답
+  - 상태 코드 : 401 (Unauthorized)
+  - 없는 ID 이거나, PASSWORD가 틀렸을 때
+</details>
+
+#
+
+<summary>
+
+## Github OAuth Login
+
+</summary>
+
+<details markdown="1">
+
+### GET `http://3.34.77.7/api/login/github`
+### App Scheme : io.issuetracker.app://auth?token={Jwt Token}
+
+</details>
+
+#
+
+<summary>
+
+## Apple OAuth Login (아직 미구현)
+
+</summary>
+
+<details markdown="1">
+
+### GET `http://3.34.77.7/api/login/apple`
+### App Scheme : io.issuetracker.app://auth?token={Jwt Token}
+
+</details>
+
+#
+
+<summary>
+
+## 전체 Issue 조회(Login 이후 첫 화면) (아직 미구현)
+
+</summary>
+
+<details markdown="1">
+
+### GET `http://3.34.77.7/api/issues`
+
+### Request
+- None
+    
+### Response
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+  "issue": [
+    {
+      "id": 1,
+      "title": "Github OAuth2",
+      "description": "Github OAuth2 구현 하기",
+      "isOpen": true,
+      "milestone": {
+        "id": 2,
+        "title": "스프린트1"
+      },
+      "label": [
+        {
+          "id": 3,
+          "title": "bug",
+          "backgroundColor": "#231341"
+        },
+        {
+          "id": 4,
+          "title": "feat",
+          "backgroundColor": "#212341"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Apple OAuth2",
+      "description": "Apple OAuth2 구현 하기",
+      "isOpen": true,
+      "milestone": {
+        "id": 6,
+        "title": "스프린트2"
+      },
+      "label": [
+        {
+          "id": 3,
+          "title": "bug",
+          "backgroundColor": "#231341"
+        },
+        {
+          "id": 4,
+          "title": "feat",
+          "backgroundColor": "#212341"
+        }
+      ]
+    }
+  ]
+}
+```
+- 에러 응답
+  - 상태 코드 : 500 (Internal Server Error)
+  - 서버가 꺼져있을 때
+
+</details>
+
+#
+
+<summary>
+
+## 특정 Issue 삭제 요청 (아직 미구현)
+
+</summary>
+
+<details markdown="1">
+
+### DELETE `http://3.34.77.7/api/issues/{issueId}`
+
+### Request
+- URL에 issueId 담아서 요청
+> 예시
+- DELETE `http://3.34.77.7/api/issues/2`
+    
+### Response
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+
+</details>
+
+#
+
+<summary>
+
+## 특정 Issue Close 요청 (아직 미구현)
+
+</summary>
+
+<details markdown="1">
+
+### PATCH `http://3.34.77.7/api/issues/{issueId}`
+
+### Request
+- URL에 issueId 담아서 요청
+> 예시
+- PATCH `http://3.34.77.7/api/issues/2`
+    
+### Response
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+
+</details>
+
+#
+
+<summary>
+
+## 특정 Issue 수정 요청 (아직 미구현)
+
+</summary>
+
+<details markdown="1">
+
+### PUT `http://3.34.77.7/api/issues/{issueId}`
+
+### Request
+- URL에 issueId 담아서 요청
+- 수정 할 데이터 body에 담아 요청
+> 예시
+- PATCH `http://3.34.77.7/api/issues/2`
+
+```
+{
+    "title": "이슈제목 바꾼다",
+    "description": "이슈 내용 바꾼다"
+}
+```    
+### Response
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+
+</details>
+
+#
