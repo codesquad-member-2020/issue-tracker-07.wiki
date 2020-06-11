@@ -25,9 +25,19 @@
 - 정상 응답 
    - 상태 코드 : 201 (Created)
    - 회원가입 성공!
+```
+{
+    "status": true
+}
+```
 - 에러 응답
   - 상태 코드 : 409 (Conflict))
   - ID가 중복 될 때
+```
+{
+    "status": false
+}
+```
 </details>
 
 #
@@ -55,9 +65,21 @@
 - 정상 응답 
    - 상태 코드 : 200 (OK)
    - 로그인 성공!
+```
+{
+    "status": true,
+    "jwtToken": "eyJIUzI1NiI6IkhTMjU2IiwidHlwIjoiSldUIiwiYWxnIjoiSFMyNTYifQ.eyJVU0VSX05BTUUiOiJtb2NoYSJ9.6HdTmbkZnVtMn8UcehXXqgooKnJ19ZYh8DWnvkAwB44"
+}
+```
 - 에러 응답
   - 상태 코드 : 401 (Unauthorized)
   - 없는 ID 이거나, PASSWORD가 틀렸을 때
+```
+{
+    "status": false,
+    "jwtToken": ""
+}
+```
 </details>
 
 #
