@@ -108,8 +108,26 @@
 <details markdown="1">
 
 ### GET `http://3.34.77.7/api/login/apple`
-### App Scheme : io.issuetracker.app://auth?token={Jwt Token}
+### Apple에 로그인 해서 얻어온 email이나 id값을 바디에 담아 요청
 
+### Request
+- id body에 담아서 요청
+```
+{
+    "id": "olaf"
+}
+```
+
+### Response
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+   - 로그인 성공!
+```
+{
+    "status": true,
+    "jwtToken": "eyJIUzI1NiI6IkhTMjU2IiwidHlwIjoiSldUIiwiYWxnIjoiSFMyNTYifQ.eyJVU0VSX05BTUUiOiJtb2NoYSJ9.6HdTmbkZnVtMn8UcehXXqgooKnJ19ZYh8DWnvkAwB44"
+}
+```
 </details>
 
 #
@@ -132,6 +150,7 @@
    - 상태 코드 : 200 (OK)
 ```
 {
+  "status": true,
   "issue": [
     {
       "id": 1,
