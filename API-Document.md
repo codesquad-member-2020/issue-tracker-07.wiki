@@ -157,6 +157,7 @@
       "title": "Github OAuth2",
       "description": "Github OAuth2 구현 하기",
       "isOpen": true,
+      "createdAt": "2020-06-16",
       "milestone": {
         "id": 2,
         "title": "스프린트1"
@@ -179,6 +180,7 @@
       "title": "Apple OAuth2",
       "description": "Apple OAuth2 구현 하기",
       "isOpen": true,
+      "createdAt": "2020-06-16",
       "milestone": {
         "id": 6,
         "title": "스프린트2"
