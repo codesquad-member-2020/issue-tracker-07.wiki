@@ -134,7 +134,7 @@
 
 <summary>
 
-## 전체 Issue 조회(Login 이후 첫 화면) (아직 미구현)
+## 전체 Issue 조회(Login 이후 첫 화면)
 
 </summary>
 
@@ -158,10 +158,12 @@
       "description": "Github OAuth2 구현 하기",
       "isOpen": true,
       "createdAt": "2020-06-16",
-      "milestone": {
-        "id": 2,
-        "title": "스프린트1"
-      },
+      "milestone": [
+        {
+          "id": 2,
+          "title": "스프린트1"
+        }
+      ],
       "label": [
         {
           "id": 3,
@@ -181,10 +183,12 @@
       "description": "Apple OAuth2 구현 하기",
       "isOpen": true,
       "createdAt": "2020-06-16",
-      "milestone": {
-        "id": 6,
-        "title": "스프린트2"
-      },
+      "milestone": [
+        {
+          "id": 6,
+          "title": "스프린트2"
+        }
+      ],
       "label": [
         {
           "id": 3,
@@ -211,7 +215,7 @@
 
 <summary>
 
-## 특정 Issue 삭제 요청 (아직 미구현)
+## 특정 Issue 삭제 요청
 
 </summary>
 
@@ -227,30 +231,45 @@
 ### Response
 - 정상 응답 
    - 상태 코드 : 200 (OK)
-
+```
+{
+  "status": true
+}
+```
 </details>
 
 #
 
 <summary>
 
-## 특정 Issue Close 요청 (아직 미구현)
+## 특정 Issue OR 선택된 Issue들 Close 요청
 
 </summary>
 
 <details markdown="1">
 
-### PATCH `http://3.34.77.7/api/issues/{issueId}`
+### PATCH `http://3.34.77.7/api/issues`
 
 ### Request
-- URL에 issueId 담아서 요청
+- Body에 issueIdList 배열과 state를 담아서 요청
+- issueIdList : 선택한 이슈 ID들을 담는 배열
+- state : "open" OR "close" 둘 중 하나 담아서 요청 
 > 예시
-- PATCH `http://3.34.77.7/api/issues/2`
-    
+- PATCH `http://3.34.77.7/api/issues`
+```
+{
+    "issueIdList": [1,2,3],
+    "state": "close"
+}
+```
 ### Response
 - 정상 응답 
    - 상태 코드 : 200 (OK)
-
+```
+{
+  "status": true
+}
+```
 </details>
 
 #
