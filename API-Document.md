@@ -357,20 +357,81 @@
 ### Response
 ```
 {
-    "status": true,
-    "issue": {
+  "status": true,
+  "issue": {
+    "id": 1,
+    "title": "이슈 제목",
+    "description": "이슈 내용",
+    "authorName": "sedin",
+    "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
+    "isOpen": true,
+    "createdAt": "2020-06-22 18:28:34",
+    "modifiedAt": "2020-06-22 18:28:34",
+    "emoji": [
+      {
         "id": 1,
-        "title": "이슈01",
-        "authorName": "sedin",
+        "unicode": "U+1F607",
+        "clickCount": 2
+      },
+      {
+        "id": 2,
+        "unicode": "U+1F923",
+        "clickCount": 5
+      }
+    ],
+    "comment": [
+      {
+        "id": 1,
+        "writer": "mocha",
         "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
-        "isOpen": true,
-        "createdAt": "2020-06-22 16:19:12",
-        "comment": [],
-        "milestone": [],
-        "label": [],
-        "assignee": []
-    }
+        "content": "댓글 내용",
+        "createdAt": "2020-06-22 18:28:34",
+        "modifiedAt": "2020-06-22 18:28:34",
+        "emoji": [
+          {
+            "id": 1,
+            "unicode": "U+1F607",
+            "clickCount": 2
+          },
+          {
+            "id": 2,
+            "unicode": "U+1F923",
+            "clickCount": 5
+          }
+        ]
+      },
+      {
+        "id": 2,
+        "writer": "ttozzi",
+        "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
+        "content": "댓글 내용",
+        "createdAt": "2020-06-22 18:28:34",
+        "modifiedAt": "2020-06-22 18:28:34"
+      }
+    ],
+    "milestone": [
+      {
+        "id": 1,
+        "title": "마일스톤 제목"
+      }
+    ],
+    "label": [
+      {
+        "id": 1,
+        "title": "feature",
+        "backgroundColor": "#FF5D5D"
+      }
+    ],
+    "assignee": [
+      {
+        "id": 1,
+        "name": "olaf",
+        "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png"
+      }
+    ]
+  }
 }
+
 ```
 
 - 정상 응답 
