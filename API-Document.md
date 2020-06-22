@@ -101,7 +101,7 @@
 
 <summary>
 
-## Apple OAuth Login (아직 미구현)
+## Apple OAuth Login
 
 </summary>
 
@@ -114,7 +114,9 @@
 - id body에 담아서 요청
 ```
 {
-    "id": "olaf"
+    "id": "sedin@naver.com",
+    "name": "mocha",
+    "token": "blahblah"
 }
 ```
 
@@ -215,6 +217,39 @@
 
 <summary>
 
+## Issue 생성 요청
+
+</summary>
+
+<details markdown="1">
+
+### POST `http://3.34.77.7/api/issues`
+
+### Request
+- Body에 title, description 담아서 요청
+> 예시
+- POST `http://3.34.77.7/api/issues`
+```
+{
+    "title": "이슈01",
+    "description": "이슈내용01"
+}
+```
+    
+### Response
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+  "status": true
+}
+```
+</details>
+
+#
+
+<summary>
+
 ## 특정 Issue 삭제 요청
 
 </summary>
@@ -303,3 +338,42 @@
 </details>
 
 #
+
+<summary>
+
+## Issue 상세 보기
+
+</summary>
+
+<details markdown="1"> 
+
+### GET `http://3.34.77.7/api/issues/{issueId}`
+
+### Request
+- URL에 issueId 담아서 요청
+> 예시
+- GET `http://3.34.77.7/api/issues/1`
+ 
+### Response
+```
+{
+    "status": true,
+    "issue": {
+        "id": 1,
+        "title": "이슈01",
+        "authorName": "sedin",
+        "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
+        "isOpen": true,
+        "createdAt": "2020-06-22 16:19:12",
+        "comment": [],
+        "milestone": [],
+        "label": [],
+        "assignee": []
+    }
+}
+```
+
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+
+</details>
