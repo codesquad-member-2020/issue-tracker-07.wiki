@@ -159,7 +159,7 @@
       "title": "Github OAuth2",
       "description": "Github OAuth2 구현 하기",
       "isOpen": true,
-      "createdAt": "2020-06-16",
+      "createdAt": "2020-06-22 18:28:34",
       "milestone": [
         {
           "id": 2,
