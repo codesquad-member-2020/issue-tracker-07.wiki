@@ -359,14 +359,31 @@
 {
   "status": true,
   "issue": {
-    "id": 1,
-    "title": "이슈 제목",
-    "description": "이슈 내용",
-    "authorName": "sedin",
-    "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
-    "isOpen": true,
-    "createdAt": "2020-06-22 18:28:34",
-    "modifiedAt": "2020-06-22 18:28:34",
+    "contents": [
+      {
+        "id": 1,
+        "title": "이슈 제목",
+        "description": "이슈 내용",
+        "authorName": "sedin",
+        "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
+        "isOpen": true,
+        "createdAt": "2020-06-22 18:28:34",
+        "modifiedAt": "2020-06-22 18:28:34",
+        "milestone": [
+          {
+            "id": 1,
+            "title": "마일스톤 제목"
+          }
+        ],
+        "label": [
+          {
+            "id": 1,
+            "title": "feature",
+            "backgroundColor": "#FF5D5D"
+          }
+        ]
+      }
+    ],
     "emoji": [
       {
         "id": 1,
@@ -406,20 +423,8 @@
         "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
         "content": "댓글 내용",
         "createdAt": "2020-06-22 18:28:34",
-        "modifiedAt": "2020-06-22 18:28:34"
-      }
-    ],
-    "milestone": [
-      {
-        "id": 1,
-        "title": "마일스톤 제목"
-      }
-    ],
-    "label": [
-      {
-        "id": 1,
-        "title": "feature",
-        "backgroundColor": "#FF5D5D"
+        "modifiedAt": "2020-06-22 18:28:34",
+        "emoji": []
       }
     ],
     "assignee": [
@@ -432,9 +437,11 @@
   }
 }
 
+
 ```
 
 - 정상 응답 
    - 상태 코드 : 200 (OK)
 
 </details>
+
