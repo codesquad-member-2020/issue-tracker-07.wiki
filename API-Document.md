@@ -445,3 +445,422 @@
 
 </details>
 
+#
+
+<summary>
+
+## Label 생성 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### POST `http://3.34.77.7/api/issues/{issueId}/labels`
+
+### Request
+> 예시
+- URL에 issueId 담아서 요청
+- Body에 title, description, backgroundColor 담아서 요청
+- POST `http://3.34.77.7/api/issues/1/labels`
+```
+{
+    "title": "feature",
+    "description": "feature",
+    "backgroundColor": "#FF5D5D"
+}
+```
+ 
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Label 전체 목록 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### GET `http://3.34.77.7/api/issues/{issueId}/labels`
+
+### Request
+> 예시
+- URL에 issueId 담아서 요청
+- GET `http://3.34.77.7/api/issues/1/labels`
+ 
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true,
+    "label": [
+        {
+            "id": 1,
+            "title": "레이블 수정2",
+            "description": "레이블 수정2",
+            "backgroundColor": "#FF5D5D"
+        },
+        {
+            "id": 2,
+            "title": "feature",
+            "description": "feature",
+            "backgroundColor": "#FF5D5D"
+        }
+    ]
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Label 상세 보기 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### GET `http://3.34.77.7/api/issues/{issueId}/labels/{labelId}`
+
+### Request
+> 예시
+- URL에 issueId, labelId 담아서 요청
+- GET `http://3.34.77.7/api/issues/1/labels/1`
+ 
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true,
+    "label": {
+        "id": 1,
+        "title": "레이블 수정2",
+        "description": "레이블 수정2",
+        "backgroundColor": "#FF5D5D"
+    }
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Label 수정 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### PUT `http://3.34.77.7/api/issues/{issueId}/labels/{labelId}`
+
+### Request
+> 예시
+- URL에 issueId, labelId 담아서 요청
+- Body에 title, description, backgroundColor 담아서 요청
+- PUT `http://3.34.77.7/api/issues/1/labels/1`
+```
+{
+    "title": "레이블 수정2",
+    "description": "레이블 수정2",
+    "backgroundColor": "#FF5D5D"
+}
+``` 
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Label 삭제 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### DELETE `http://3.34.77.7/api/issues/{issueId}/labels/{labelId}`
+
+### Request
+> 예시
+- URL에 issueId, labelId 담아서 요청
+- DELETE `http://3.34.77.7/api/issues/1/labels/1`
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Label 부착 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### PATCH `http://3.34.77.7/api/issues/{issueId}/labels/{labelId}`
+
+### Request
+> 예시
+- URL에 issueId, labelId 담아서 요청
+- PATCH `http://3.34.77.7/api/issues/1/labels/1`
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Milestone 생성 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### POST `http://3.34.77.7/api/issues/{issueId}/milestones`
+
+### Request
+> 예시
+- URL에 issueId 담아서 요청
+- Body에 title, dueDate, description 담아서 요청
+- POST `http://3.34.77.7/api/issues/1/milestones`
+```
+{
+    "title": "1번 이슈에 마일스톤 제목2",
+    "dueDate": "2020-06-25",
+    "description": "1번 이슈에 마일스톤 내용2"
+}
+```
+ 
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Milestone 전체 목록 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### GET `http://3.34.77.7/api/issues/{issueId}/milestones`
+
+### Request
+> 예시
+- URL에 issueId 담아서 요청
+- GET `http://3.34.77.7/api/issues/1/milestones`
+ 
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true,
+    "milestone": [
+        {
+            "id": 1,
+            "title": "1번 이슈에 마일스톤 제목1",
+            "description": "1번 이슈에 마일스톤 내용1",
+            "dueDate": "2020-06-25",
+            "progress": 0,
+            "openedIssueCount": 0,
+            "closedIssueCount": 0
+        },
+        {
+            "id": 2,
+            "title": "1번 이슈에 마일스톤 제목2",
+            "description": "1번 이슈에 마일스톤 내용2",
+            "dueDate": "2020-06-25",
+            "progress": 0,
+            "openedIssueCount": 0,
+            "closedIssueCount": 0
+        }
+    ]
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Milestone 상세 보기 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### GET `http://3.34.77.7/api/issues/{issueId}/milestones/{milestoneId}`
+
+### Request
+> 예시
+- URL에 issueId, milestoneId 담아서 요청
+- GET `http://3.34.77.7/api/issues/1/milestones/1`
+ 
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true,
+    "milestone": {
+        "id": 1,
+        "title": "1번 이슈에 마일스톤 제목1",
+        "dueDate": "2020-06-25",
+        "description": "1번 이슈에 마일스톤 내용1"
+    }
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Milestone 수정 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### PUT `http://3.34.77.7/api/issues/{issueId}/milestones/{milestoneId}`
+
+### Request
+> 예시
+- URL에 issueId, milestoneId 담아서 요청
+- Body에 title, dueDate, description 담아서 요청
+- PUT `http://3.34.77.7/api/issues/1/milestones/1`
+```
+{
+    "title": "1번 이슈에 마일스톤 제목2",
+    "dueDate": "2020-06-25",
+    "description": "1번 이슈에 마일스톤 내용2"
+}
+``` 
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Milestone 삭제 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### DELETE `http://3.34.77.7/api/issues/{issueId}/milestones/{milestoneId}`
+
+### Request
+> 예시
+- URL에 issueId, milestoneId 담아서 요청
+- DELETE `http://3.34.77.7/api/issues/1/milestones/1`
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Milestone 부착 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### PATCH `http://3.34.77.7/api/issues/{issueId}/milestones/{milestoneId}`
+
+### Request
+> 예시
+- URL에 issueId, milestoneId 담아서 요청
+- PATCH `http://3.34.77.7/api/issues/1/milestones/1`
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
