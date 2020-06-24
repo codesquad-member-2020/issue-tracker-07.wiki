@@ -819,3 +819,166 @@
 ```
 
 </details>
+
+#
+
+<summary>
+
+## Assignee 전체 목록 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### GET `http://3.34.77.7/api/assignees`
+
+### Request
+> 예시
+- GET `http://3.34.77.7/api/assignees`
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true,
+    "assignee": [
+        {
+            "id": 1,
+            "name": "sedin",
+            "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png"
+        },
+        {
+            "id": 2,
+            "name": "mocha",
+            "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/apple.png"
+        }
+    ]
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Assignee 부착 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### PATCH `http://3.34.77.7/api/issues/{issueId}/assignees/{assigneeId}`
+
+### Request
+> 예시
+- URL에 issueId, assigneeId 담아서 요청
+- PATCH `http://3.34.77.7/api/issues/1/assignees/1`
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Comment 생성 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### POST `http://3.34.77.7/api/issues/{issueId}/comments`
+
+### Request
+> 예시
+- URL에 issueId 담아서 요청
+- Body에 content 담아서 요청
+- POST `http://3.34.77.7/api/issues/1/comments`
+```
+{
+    "content": "댓글 달기 요청"
+}
+```
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Commnet 수정 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### PUT `http://3.34.77.7/api/comments/{commentId}`
+
+### Request
+> 예시
+- URL에 commentId 담아서 요청
+- Body에 content 담아서 요청
+- PUT `http://3.34.77.7/api/comments/1`
+```
+{
+    "content": "댓글 수정 요청"
+}
+```
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
+
+#
+
+<summary>
+
+## Comment 삭제 요청
+
+</summary>
+
+<details markdown="1"> 
+
+### DELETE `http://3.34.77.7/api/comments/{commentId}`
+
+### Request
+> 예시
+- URL에 commentId 담아서 요청
+- DELETE `http://3.34.77.7/api/comments/1`
+### Response
+> 예시
+- 정상 응답 
+   - 상태 코드 : 200 (OK)
+```
+{
+    "status": true
+}
+```
+
+</details>
