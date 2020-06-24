@@ -311,7 +311,7 @@
 
 <summary>
 
-## 특정 Issue 수정 요청 (아직 미구현)
+## 특정 Issue 수정 요청
 
 </summary>
 
@@ -357,86 +357,41 @@
 ### Response
 ```
 {
-  "status": true,
-  "issue": {
-    "contents": [
-      {
-        "id": 1,
-        "title": "이슈 제목",
-        "description": "이슈 내용",
-        "authorName": "sedin",
-        "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
-        "isOpen": true,
-        "createdAt": "2020-06-22 18:28:34",
-        "modifiedAt": "2020-06-22 18:28:34",
-        "milestone": [
-          {
+    "status": true,
+    "id": 1,
+    "title": "이슈01",
+    "isOpen": true,
+    "comment": [
+        {
+            "id": 1,
+            "name": "sejin",
+            "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
+            "content": "이슈내용01",
+            "createdAt": "2020-06-24 17:48:01",
+            "modifiedAt": "2020-06-24 17:48:01"
+        }
+    ],
+    "milestone": [
+        {
             "id": 1,
             "title": "마일스톤 제목"
-          }
-        ],
-        "label": [
-          {
-            "id": 1,
-            "title": "feature",
-            "backgroundColor": "#FF5D5D"
-          }
-        ]
-      }
+        }
     ],
-    "emoji": [
-      {
-        "id": 1,
-        "unicode": "U+1F607",
-        "clickCount": 2
-      },
-      {
-        "id": 2,
-        "unicode": "U+1F923",
-        "clickCount": 5
-      }
-    ],
-    "comment": [
-      {
-        "id": 1,
-        "writer": "mocha",
-        "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
-        "content": "댓글 내용",
-        "createdAt": "2020-06-22 18:28:34",
-        "modifiedAt": "2020-06-22 18:28:34",
-        "emoji": [
-          {
+    "label": [
+        {
             "id": 1,
-            "unicode": "U+1F607",
-            "clickCount": 2
-          },
-          {
-            "id": 2,
-            "unicode": "U+1F923",
-            "clickCount": 5
-          }
-        ]
-      },
-      {
-        "id": 2,
-        "writer": "ttozzi",
-        "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png",
-        "content": "댓글 내용",
-        "createdAt": "2020-06-22 18:28:34",
-        "modifiedAt": "2020-06-22 18:28:34",
-        "emoji": []
-      }
+            "title": "scrum",
+            "backgroundColor": "#d4c5f9"
+        }
     ],
     "assignee": [
-      {
-        "id": 1,
-        "name": "olaf",
-        "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png"
-      }
+        {
+            "id": 1,
+            "name": "sejin",
+            "imageUrl": "https://codesquad-mocha.s3.ap-northeast-2.amazonaws.com/github.png"
+        }
     ]
-  }
 }
-
 
 ```
 
