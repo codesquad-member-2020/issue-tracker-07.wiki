@@ -455,13 +455,13 @@
 
 <details markdown="1"> 
 
-### POST `http://3.34.77.7/api/issues/{issueId}/labels`
+### POST `http://3.34.77.7/api/labels`
 
 ### Request
 > 예시
 - URL에 issueId 담아서 요청
 - Body에 title, description, backgroundColor 담아서 요청
-- POST `http://3.34.77.7/api/issues/1/labels`
+- POST `http://3.34.77.7/api/labels`
 ```
 {
     "title": "feature",
@@ -492,12 +492,12 @@
 
 <details markdown="1"> 
 
-### GET `http://3.34.77.7/api/issues/{issueId}/labels`
+### GET `http://3.34.77.7/api/labels`
 
 ### Request
 > 예시
 - URL에 issueId 담아서 요청
-- GET `http://3.34.77.7/api/issues/1/labels`
+- GET `http://3.34.77.7/api/labels`
  
 ### Response
 > 예시
@@ -535,12 +535,12 @@
 
 <details markdown="1"> 
 
-### GET `http://3.34.77.7/api/issues/{issueId}/labels/{labelId}`
+### GET `http://3.34.77.7/api/labels/{labelId}`
 
 ### Request
 > 예시
 - URL에 issueId, labelId 담아서 요청
-- GET `http://3.34.77.7/api/issues/1/labels/1`
+- GET `http://3.34.77.7/api/labels/1`
  
 ### Response
 > 예시
@@ -570,7 +570,7 @@
 
 <details markdown="1"> 
 
-### PUT `http://3.34.77.7/api/issues/{issueId}/labels/{labelId}`
+### PUT `http://3.34.77.7/api/labels/{labelId}`
 
 ### Request
 > 예시
@@ -606,7 +606,7 @@
 
 <details markdown="1"> 
 
-### DELETE `http://3.34.77.7/api/issues/{issueId}/labels/{labelId}`
+### DELETE `http://3.34.77.7/api/labels/{labelId}`
 
 ### Request
 > 예시
@@ -662,13 +662,13 @@
 
 <details markdown="1"> 
 
-### POST `http://3.34.77.7/api/issues/{issueId}/milestones`
+### POST `http://3.34.77.7/api/milestones`
 
 ### Request
 > 예시
 - URL에 issueId 담아서 요청
 - Body에 title, dueDate, description 담아서 요청
-- POST `http://3.34.77.7/api/issues/1/milestones`
+- POST `http://3.34.77.7/api/milestones`
 ```
 {
     "title": "1번 이슈에 마일스톤 제목2",
@@ -699,12 +699,12 @@
 
 <details markdown="1"> 
 
-### GET `http://3.34.77.7/api/issues/{issueId}/milestones`
+### GET `http://3.34.77.7/api/milestones`
 
 ### Request
 > 예시
 - URL에 issueId 담아서 요청
-- GET `http://3.34.77.7/api/issues/1/milestones`
+- GET `http://3.34.77.7/api/milestones`
  
 ### Response
 > 예시
@@ -748,12 +748,12 @@
 
 <details markdown="1"> 
 
-### GET `http://3.34.77.7/api/issues/{issueId}/milestones/{milestoneId}`
+### GET `http://3.34.77.7/api/milestones/{milestoneId}`
 
 ### Request
 > 예시
 - URL에 issueId, milestoneId 담아서 요청
-- GET `http://3.34.77.7/api/issues/1/milestones/1`
+- GET `http://3.34.77.7/api/milestones/1`
  
 ### Response
 > 예시
@@ -783,13 +783,13 @@
 
 <details markdown="1"> 
 
-### PUT `http://3.34.77.7/api/issues/{issueId}/milestones/{milestoneId}`
+### PUT `http://3.34.77.7/api/milestones/{milestoneId}`
 
 ### Request
 > 예시
 - URL에 issueId, milestoneId 담아서 요청
 - Body에 title, dueDate, description 담아서 요청
-- PUT `http://3.34.77.7/api/issues/1/milestones/1`
+- PUT `http://3.34.77.7/api/milestones/1`
 ```
 {
     "title": "1번 이슈에 마일스톤 제목2",
@@ -819,7 +819,7 @@
 
 <details markdown="1"> 
 
-### DELETE `http://3.34.77.7/api/issues/{issueId}/milestones/{milestoneId}`
+### DELETE `http://3.34.77.7/api/milestones/{milestoneId}`
 
 ### Request
 > 예시
